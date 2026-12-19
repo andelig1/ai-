@@ -1,8 +1,6 @@
 《トリック・オア・アリス》简体中文补丁
 
 基于 ahhhh-ara/ai- 的初译，包含中文界面及部分人工校对的正文。
-首次使用请确认底包 package.dat 约为 2 GB。若只有几百字节，请运行 git lfs pull。
-双击 build.bat，会在 ready 文件夹生成通过校验的完整补丁，保留底包不变。
-退出游戏并备份本地修改。将 ready 内的四个文件覆盖到游戏副本，启动 TrickOrAlice ch.exe。
-不要直接复制外层的 package.dat，那是初译底包。请保留日文原版。
-后续更新只需获取变化的文件，重新运行 build.bat。仅剧情变化时可只复制 ready 内的 package.dat。
+退出游戏，把整个「机翻补丁」文件夹放在游戏副本根目录，双击文件夹内的「安装汉化.bat」。
+安装完成后，在游戏根目录启动 TrickOrAlice ch.exe。详细步骤和恢复方法见仓库首页 README.md。
+补丁内的 package.dat 是约 2 GB 的初译底包，不能直接覆盖。只更新剧情时请替换 patch.bin 后重新安装。
